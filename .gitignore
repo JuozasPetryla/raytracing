@@ -1,0 +1,4 @@
+out.ppm
+compile_commands.json
+build/
+.cache/
